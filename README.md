@@ -37,4 +37,4 @@ pyquiz-starter/
 - [rich](https://github.com/Textualize/rich) — terminal formatting and visuals
 
 ###Author 
-Designed by Neethu
+Designed by Neethu K
