@@ -35,3 +35,6 @@ pyquiz-starter/
 ## Dependencies
 
 - [rich](https://github.com/Textualize/rich) — terminal formatting and visuals
+
+###Author 
+Designed by Neethu
